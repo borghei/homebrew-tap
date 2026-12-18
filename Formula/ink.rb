@@ -1,20 +1,20 @@
 class Ink < Formula
   desc "A terminal markdown reader that actually looks good"
   homepage "https://github.com/borghei/ink"
-  version "0.17.0"
+  version "0.17.1"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/borghei/ink/releases/download/v0.17.0/ink-macos-arm64"
-      sha256 "58206c892c813b6e3c35ca23f6b8e7673570f3a71008206bfad5d8dc2f050083"
+      url "https://github.com/borghei/ink/releases/download/v0.17.1/ink-macos-arm64"
+      sha256 "6fe0393ffa49216baf243b65b6013a2eb627f0c591e2fbbe74e073f8b06bd010"
 
       def install
         bin.install "ink-macos-arm64" => "ink"
       end
     else
-      url "https://github.com/borghei/ink/releases/download/v0.17.0/ink-macos-amd64"
-      sha256 "3b8de7606d291e904a926f9beba9b0ae8f8b4872fa34d09f9539eaa1e8cd1357"
+      url "https://github.com/borghei/ink/releases/download/v0.17.1/ink-macos-amd64"
+      sha256 "2f862c5a792e6bddee3bcb8f5ca4c6a5a3d5622a17edb9448c8f6ca17ccfd655"
 
       def install
         bin.install "ink-macos-amd64" => "ink"
@@ -24,15 +24,15 @@ class Ink < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/borghei/ink/releases/download/v0.17.0/ink-linux-arm64"
-      sha256 "21c9d87f47df59f4f99ea24018dbdc9af8655ec78a9c9ba081e31e3917464efc"
+      url "https://github.com/borghei/ink/releases/download/v0.17.1/ink-linux-arm64"
+      sha256 "ec51bc8a2a341557a8b7187a508187f9491b1108e5f166cd5ce5448497097c2e"
 
       def install
         bin.install "ink-linux-arm64" => "ink"
       end
     else
-      url "https://github.com/borghei/ink/releases/download/v0.17.0/ink-linux-amd64"
-      sha256 "241f6dbae6f9fcc940b22c6154dce632ee5e9aa0ffb243de0ca690356e7c15a5"
+      url "https://github.com/borghei/ink/releases/download/v0.17.1/ink-linux-amd64"
+      sha256 "f24749991dec0a945a8ca45611a0e7b32efa832a24abb9e67f5c779fb1ba541d"
 
       def install
         bin.install "ink-linux-amd64" => "ink"
